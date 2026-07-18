@@ -1,4 +1,4 @@
-# IDE (clangd) segédkonfig: az Oscar64 vendorolt headerjeit így találja
-# meg a nyelvi szerver; a tényleges fordítást az oscar64 végzi (Makefile).
+# IDE (clangd) helper config: lets the language server find the vendored
+# Oscar64 headers; the actual compilation is done by oscar64 (see Makefile).
 CompileFlags:
   Add: [-Ioscar64/include, -I../oscar64/include, -Wno-unknown-pragmas]
