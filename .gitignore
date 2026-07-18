@@ -1,0 +1,11 @@
+# a demo fordítási kimenete (demo.prg + generált .asm/.map/.lbl/.int)
+build/
+
+# a vendorolt Oscar64 lokálisan épített binárisa és köztes objektumai
+# (a Makefile első futáskor újraépíti: make -C oscar64/make compiler)
+oscar64/bin/
+oscar64/build/
+
+# szerkesztő / OS szemét
+.DS_Store
+*.swp

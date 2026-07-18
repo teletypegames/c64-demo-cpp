@@ -1,0 +1,4 @@
+# IDE (clangd) segédkonfig: az Oscar64 vendorolt headerjeit így találja
+# meg a nyelvi szerver; a tényleges fordítást az oscar64 végzi (Makefile).
+CompileFlags:
+  Add: [-Ioscar64/include, -I../oscar64/include, -Wno-unknown-pragmas]
