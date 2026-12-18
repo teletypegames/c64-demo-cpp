@@ -1,0 +1,11 @@
+{
+  "name": "c64-demo-cpp",
+  "title": "Teletype Games C64 Demo (C)",
+  "author": "Teletype Games",
+  "desc": "The Teletype Games C64 slide show ported from 6502 assembly to C with the Oscar64 compiler: five slides with per-slide transitions, the TTG logo with a gold color wash, a credits scroller, a parallax starfield with sprites, a typewriter confession slide, and SID music.",
+  "repo": "https://git.teletypegames.org/games/c64-demo-cpp",
+  "site": "https://git.teletypegames.org/games/c64-demo-cpp",
+  "license": "MIT",
+  "category": "demo",
+  "version": "1.0.0"
+}
