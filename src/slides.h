@@ -17,10 +17,5 @@ void s4_update(void);
 void s5_init(void);                  // the assembly confession (typewriter)
 void s5_update(void);
 
-#pragma compile("slide1.c")
-#pragma compile("slide2.c")
-#pragma compile("slide3.c")
-#pragma compile("slide4.c")
-#pragma compile("slide5.c")
 
 #endif

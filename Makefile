@@ -1,6 +1,6 @@
 NAME    := demo
 OSCAR64 := oscar64/bin/oscar64
-SRC     := src/main.c
+SRC     := $(sort $(wildcard src/*.c))
 SRCS    := $(wildcard src/*.c src/*.h)
 PRG     := build/$(NAME).prg
 EMU     := x64sc

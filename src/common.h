@@ -27,6 +27,5 @@ extern const char fadetbl[16];       // fade-to-black: color -> one shade darker
 extern char framectr;                // frame counter, driven by the slide updates
 extern char washphase;               // gold wash offset (slides 1 and 2)
 
-#pragma compile("common.c")
 
 #endif

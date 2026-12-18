@@ -11,6 +11,5 @@ void music_unmute(void);
 
 extern char mus_muted;               // 1 = muted (song position frozen too)
 
-#pragma compile("music.c")
 
 #endif

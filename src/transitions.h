@@ -22,6 +22,5 @@ extern char slide;
 extern const char tin_tbl[NUM_SLIDES];
 extern const char tout_tbl[NUM_SLIDES];
 
-#pragma compile("transitions.c")
 
 #endif
