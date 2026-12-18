@@ -1,5 +1,5 @@
 NAME    := demo
-OSCAR64 := oscar64/bin/oscar64
+OSCAR64 ?= oscar64
 SRC     := $(sort $(wildcard src/*.c))
 SRCS    := $(wildcard src/*.c src/*.h)
 PRG     := build/$(NAME).prg
@@ -13,18 +13,16 @@ deps:
 ifeq ($(UNAME_S),Darwin)
 	@command -v brew >/dev/null 2>&1 || { echo "Homebrew is required. Install it: https://brew.sh"; exit 1; }
 	brew install vice
+	@command -v $(OSCAR64) >/dev/null 2>&1 || echo "Oscar64 is not on the PATH: build it from https://github.com/drmortalwombat/oscar64, or use the dev container."
 else
 	@echo "The 'deps' target is only automated on macOS (Darwin). Detected OS: $(UNAME_S)"
-	@echo "Install the VICE emulator (x64sc) manually. Oscar64 is vendored and builds itself."
+	@echo "Install the VICE emulator (x64sc) and Oscar64 manually, or build in the dev container (c64-builder has both)."
 	@exit 1
 endif
 
-$(OSCAR64):
-	$(MAKE) -C oscar64/make compiler
-
 build: $(PRG)
 
-$(PRG): $(SRCS) $(OSCAR64)
+$(PRG): $(SRCS)
 	@mkdir -p build
 	$(OSCAR64) -n -O2 -o=$(PRG) $(SRC)
 
